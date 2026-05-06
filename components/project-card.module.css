@@ -1,0 +1,167 @@
+.card {
+  --card-accent: var(--status-planning);
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--radius-md);
+  background: var(--bg-panel);
+  transition:
+    transform var(--motion-fast),
+    box-shadow var(--motion-fast),
+    border-color var(--motion-fast);
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-hover);
+}
+
+.card:hover .deleteButton {
+  opacity: 1;
+}
+
+.dragging {
+  box-shadow: var(--shadow-hover);
+}
+
+.statusPlanning {
+  --card-accent: var(--status-planning);
+}
+
+.statusProgress {
+  --card-accent: var(--status-progress);
+}
+
+.statusBlocked {
+  --card-accent: var(--status-blocked);
+}
+
+.statusDone {
+  --card-accent: var(--status-done);
+}
+
+.statusBar {
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: var(--card-status-bar-width);
+  background: var(--card-accent);
+}
+
+.body {
+  display: grid;
+  gap: var(--space-3);
+  padding: var(--space-4);
+  padding-left: calc(var(--space-4) + var(--card-status-bar-width));
+}
+
+.topRow {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-3);
+}
+
+.title {
+  min-width: 0;
+  font-size: var(--fs-body);
+  line-height: 1.45;
+  font-weight: 600;
+  color: var(--text-primary);
+  overflow-wrap: anywhere;
+}
+
+.deleteButton,
+.handle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border: 1px solid transparent;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: var(--text-tertiary);
+  transition:
+    background-color var(--motion-fast),
+    color var(--motion-fast),
+    border-color var(--motion-fast),
+    opacity var(--motion-fast);
+}
+
+.deleteButton {
+  opacity: 0;
+  flex: 0 0 auto;
+}
+
+.deleteButton:hover,
+.deleteButton:focus-visible {
+  background: color-mix(in srgb, var(--danger) 10%, white);
+  border-color: color-mix(in srgb, var(--danger) 20%, white);
+  color: var(--danger);
+  opacity: 1;
+}
+
+.handle {
+  cursor: grab;
+}
+
+.handle:hover,
+.handle:focus-visible {
+  background: var(--bg-subtle);
+  color: var(--text-primary);
+  border-color: var(--border);
+}
+
+.toolChip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  width: fit-content;
+  height: var(--chip-height);
+  padding: 0 8px;
+  border-radius: var(--radius-sm);
+  font-size: var(--fs-meta);
+  line-height: 1;
+  font-weight: 500;
+}
+
+.toolCodex {
+  background: var(--tool-codex-soft);
+  color: var(--tool-codex);
+}
+
+.toolClaude {
+  background: var(--tool-claude-soft);
+  color: var(--tool-claude);
+}
+
+.toolCursor {
+  background: var(--tool-cursor-soft);
+  color: var(--tool-cursor);
+}
+
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+}
+
+.time {
+  color: var(--text-tertiary);
+  font-size: var(--fs-meta);
+  line-height: var(--lh-meta);
+  overflow-wrap: anywhere;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card,
+  .deleteButton,
+  .handle {
+    transition: none;
+  }
+
+  .card:hover,
+  .dragging {
+    transform: none;
+  }
+}

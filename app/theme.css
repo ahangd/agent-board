@@ -1,0 +1,113 @@
+:root {
+  --bg-app: #fafafa;
+  --bg-panel: #ffffff;
+  --bg-panel-alt: #f7f8fb;
+  --bg-subtle: #f3f4f6;
+
+  --border: #ececee;
+
+  --text-primary: #111827;
+  --text-secondary: #6b7280;
+  --text-tertiary: #9ca3af;
+
+  --status-planning: #9ca3af;
+  --status-progress: #3b82f6;
+  --status-blocked: #f97316;
+  --status-done: #10b981;
+
+  --danger: #ef4444;
+  --brand: #4f46e5;
+
+  --status-planning-soft: color-mix(in srgb, var(--status-planning) 10%, white);
+  --status-progress-soft: color-mix(in srgb, var(--status-progress) 10%, white);
+  --status-blocked-soft: color-mix(in srgb, var(--status-blocked) 10%, white);
+  --status-done-soft: color-mix(in srgb, var(--status-done) 10%, white);
+
+  --tool-codex: #111827;
+  --tool-codex-soft: #f3f4f6;
+  --tool-claude: #c2410c;
+  --tool-claude-soft: #fff7ed;
+  --tool-cursor: #2563eb;
+  --tool-cursor-soft: #eff6ff;
+
+  --fs-h1: 24px;
+  --lh-h1: 1.25;
+  --fw-h1: 600;
+
+  --fs-h2: 16px;
+  --lh-h2: 1.35;
+  --fw-h2: 600;
+
+  --fs-body: 14px;
+  --lh-body: 1.5;
+  --fw-body: 400;
+
+  --fs-meta: 12px;
+  --lh-meta: 1.4;
+  --fw-meta: 400;
+
+  --fs-subtitle: 13px;
+  --lh-subtitle: 1.45;
+  --fw-subtitle: 400;
+
+  --fs-label: 14px;
+  --lh-label: 1.4;
+  --fw-label: 500;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+
+  --radius-sm: 6px;
+  --radius-control: 8px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-pill: 999px;
+
+  --shadow-card: 0 1px 2px rgba(16, 24, 40, 0.04);
+  --shadow-hover: 0 4px 12px rgba(16, 24, 40, 0.06);
+  --shadow-panel-float: 0 12px 28px rgba(16, 24, 40, 0.08);
+  --shadow-overlay: 0 12px 24px rgba(16, 24, 40, 0.08);
+  --shadow-popover: 0 10px 20px rgba(16, 24, 40, 0.08);
+
+  --board-column-width: 292px;
+  --board-column-gap: 16px;
+  --agent-panel-width: 380px;
+  --agent-panel-collapsed-width: 64px;
+  --board-header-min-height: 92px;
+  --board-header-action-space: 120px;
+  --content-max-readable: 620px;
+  --icon-button-size-sm: 28px;
+  --badge-height: 24px;
+  --badge-min-width: 28px;
+  --column-empty-min-height: 140px;
+  --message-bubble-max-width: 292px;
+  --message-bubble-radius: 12px;
+  --message-bubble-tail-radius: 8px;
+
+  --control-height-xs: 32px;
+  --control-height-2xs: 28px;
+  --control-height-sm: 28px;
+  --control-height-md: 36px;
+  --control-height-lg: 40px;
+  --chip-height: 20px;
+  --status-dot-size: 8px;
+  --card-status-bar-width: 3px;
+
+  --focus-ring: 0 0 0 2px rgba(79, 70, 229, 0.24);
+  --focus-ring-thin: 0 0 0 1.5px rgba(79, 70, 229, 0.28);
+
+  --motion-fast: 160ms ease;
+  --motion-normal: 220ms ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --motion-fast: 0ms linear;
+    --motion-normal: 0ms linear;
+  }
+}
